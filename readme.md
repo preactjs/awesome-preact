@@ -200,6 +200,7 @@
 - [ligungi](https://ligungi.org) - Play Gungi, the HUNTER×HUNTER strategy board game, online: real-time games over WebSockets, a bot in a Web Worker and a framework-free board, with prerendered public pages _([GitHub Project](https://github.com/beater-studios/ligungi))_.
 - [Ellaz](https://ellaz.fun/) - Free browser games for kids and grown-ups, an offline-capable PWA built on Preact (via preact/compat) and Phaser. _([GitHub project](https://github.com/Sigmafier/ellaz-games))_.
 - [Wiro AI Browser Extension](https://wiro.ai/browser-extension) - Runs AI models on images, video, audio and text from the right-click menu; its side panel is a Preact app shared by the Chromium, Firefox and Safari builds _([GitHub Project](https://github.com/wiroai/Wiro-Extension-Core))_.
+- [PaperAloud](https://paperaloud.xiaomidi.fun/) - Offline-first academic PDF neural text-to-speech PWA built with Astro 5 and Preact islands, running local Kokoro-82M WebGPU/WASM voices with two-column reordering _([MIT Citation Cleaner](https://github.com/LiuZhiXiong/academic-pdf-citation-stripper))_.
 
 ### Related Libraries
 - [React](https://github.com/facebook/react) - A declarative, efficient, and flexible JavaScript library for building user interfaces.
