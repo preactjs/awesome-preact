@@ -122,6 +122,7 @@
 - [Clio.css Preact](https://github.com/surfine/clio.css/tree/main/packages/preact) - Preact components for clio.css, which draws Classic Mac OS and NeXTSTEP windows, menus and controls.
 - [Plandalf for Preact](https://github.com/plandalf/preact-plandalf) - Buy button, inline checkout and deadline timer components for Plandalf, a hosted checkout, without `preact/compat`.
 - [Oversia AI Notice](https://github.com/sentinel-governance/ai-notice) - One-line "You're chatting with an AI" notice for chatbots, as a custom element or a component through `preact/compat`.
+- [Preact Nano Pay](https://github.com/dhyabi2/preact-nano-pay) - Checkout component for Nano (XNO) payments: a `nano:` wallet link and QR code with the exact amount, and an `onPaid` callback once the send is confirmed on the ledger.
 
 ### Libraries
 - [Redux Zero](https://github.com/concretesolutions/redux-zero) - A lightweight state container based on Redux with a single store and no reducers.
