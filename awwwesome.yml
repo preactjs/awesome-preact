@@ -1,0 +1,4 @@
+source: readme.md
+description: Resources about the Preact ecosystem
+theme:
+  name: minimal
